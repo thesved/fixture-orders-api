@@ -1,0 +1,14 @@
+{
+  "name": "fixture-orders-api",
+  "version": "1.0.0",
+  "description": "Tiny orders API fixture used for sandboxed-agent acceptance tests (clone, fix, tests pass, PR).",
+  "main": "src/orders.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}

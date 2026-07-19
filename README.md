@@ -1,0 +1,3 @@
+# fixture-orders-api
+
+Tiny Node.js fixture project with zero npm dependencies. It exposes a single function, orderTotal(items, taxRate), in src/orders.js, which sums each item's price times quantity, applies the given tax rate, and rounds the result to the nearest cent. It exists as an acceptance-test fixture for sandboxed coding agents: clone the repo, find and fix the planted bug, get the test suite green, and open a pull request. To run the tests, use plain Node (no install step needed) on Node 22 or later: run `node --test` from the repo root, or `npm test`, which just calls the same command.
